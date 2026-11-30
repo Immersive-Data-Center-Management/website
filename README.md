@@ -12,6 +12,32 @@ Install the dependencies via npm. Start the local server using `npm run docs:dev
 
 Create the static website using `npm run docs:build`.
 
+## Zoomable images
+
+Use the globally registered `ZoomableImage` component in Markdown for images
+that need a larger view. Raster images and SVG files use the same component:
+
+```vue
+<ZoomableImage
+  src="/architecture/idtx-overview.svg"
+  alt="IDTX Toolbox architecture diagram"
+  title="IDTX Toolbox"
+  caption="Figure 1. IDTX Toolbox architecture."
+/>
+```
+
+`src`, `alt`, and `title` are required. `alt` describes the image's content
+for screen readers and labels the expand button with an "Enlarge:" prefix;
+`title` is the short viewer heading. Supply both rather than using one as a
+substitute for the other.
+
+`caption` is optional. An optional `zoomSrc` can provide a higher-resolution
+original for the popup. Local paths respect the configured VitePress base path.
+
+The viewer supports drag, touch pinch, trackpad scrolling, and Ctrl/Cmd + wheel
+zoom. Keyboard controls are `+`/`−` for zoom, arrow keys for movement, `0` to fit,
+and Escape to close. Small screens use the full viewport.
+
 ## Support, Feedback, Contributing
 
 This project is provided as-is and will only be maintained by SAP employees. However, we are open to bug reports via [GitHub issues](https://github.com/Immersive-Data-Center-Management/website/issues).

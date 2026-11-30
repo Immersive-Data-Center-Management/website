@@ -18,7 +18,12 @@ This separation allows content preparation and application development to use th
 
 The toolbox follows a content workflow from preparation to distribution and visualisation. Forge processes USD files, Core makes hosted assets available to clients, and Flow converts supported USD scene elements into native Godot nodes.
 
-![IDTX Toolbox architecture diagram](/architecture/idtx-overview.png)
+<ZoomableImage
+  src="/architecture/idtx-overview.svg"
+  alt="IDTX Toolbox architecture diagram"
+  title="IDTX Toolbox"
+  caption="Figure 1. IDTX Toolbox architecture."
+/>
 
 ### IDTX Flow: bring USD into Godot
 

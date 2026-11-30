@@ -20,6 +20,7 @@
     "format:write": "prettier --write \"docs/**/*.md\""
   },
   "dependencies": {
+    "@panzoom/panzoom": "^4.6.2",
     "@ui5/webcomponents": "^2.29.0",
     "@ui5/webcomponents-icons": "^2.29.0"
   }

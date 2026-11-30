@@ -5,6 +5,7 @@ import NewsArticleDate from './components/NewsArticleDate.vue'
 import HomeIllustrations from './components/HomeIllustrations.vue'
 import './custom.css'
 import GitHubButton from './components/GitHubButton.vue'
+import ZoomableImage from './components/image-viewer/ZoomableImage.vue'
 
 export default {
   extends: DefaultTheme,
@@ -14,6 +15,7 @@ export default {
   }),
   async enhanceApp({ app }) {
     app.component('GitHubButton', GitHubButton)
+    app.component('ZoomableImage', ZoomableImage)
     if (typeof window !== 'undefined') {
       const { setTheme } = await import('@ui5/webcomponents-base/dist/config/Theme.js')
       await setTheme('sap_horizon')

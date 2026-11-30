@@ -18,7 +18,12 @@ The components described below address different parts of this workflow: prepari
 
 The architecture separates asset information from 3D content while providing mechanisms to connect them. AAS representations can reference hosted USD resources, and visualisation applications can load those resources for interactive use.
 
-![Overall IDCM architecture, showing component relationships and integration paths](/architecture/overall-architecture.png)
+<ZoomableImage
+  src="/architecture/overall-architecture.png"
+  alt="Overall IDCM architecture, showing component relationships and integration paths"
+  title="Overall architecture"
+  caption="Figure 1. Overall IDCM architecture."
+/>
 
 ### Prepare Infrastructure Data
 

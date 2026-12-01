@@ -6,13 +6,13 @@ excerpt: "Tabular operation results, a date-and-time range picker, local favouri
 
 # IDCM Develops BaSyx UI Improvements at the IPCEI-CIS Hackathon in Potsdam
 
-Tabular operation results, a date-and-time range picker, local favourites and a first 3D placement prototype: at the hackathon in Potsdam, the IDCM team developed quality-of-life and user-experience improvements for the Eclipse BaSyx AAS Web UI. The next step is a planned pull request to the official project.
+Tabular operation results, a date-and-time range picker, local favourites and a first 3D placement prototype: at the hackathon in Potsdam, the IDCM team developed quality-of-life and user-experience improvements for the Eclipse BaSyx AAS Web UI. The changes are about to be offered to BaSyx project to be incorporated.
 
 The IDCM team participated in the **[IPCEI-CIS Hackathon “From Bare Metal Up”](https://apeirora.eu/content/news/apeirora-ipcei-cis-hackathon/)**, held from **24 to 26 November 2026 at the SAP Innovation Center in Potsdam**. The event brought together the IPCEI-CIS and NeoNephos community for three days of hands-on technical development.
 
 As users of BaSyx, we value being part of its open-source community. Our motivation went beyond requirements specific to IDCM: we wanted to give something back by addressing everyday usability challenges that other BaSyx users encounter as well. These quality-of-life and UX improvements aim to make operation results easier to read, time ranges easier to enter and frequently needed assets easier to revisit.
 
-Under the theme **“From workarounds to direct workflows”**, the team focused on four tasks: viewing operation results, entering a timespan, managing local favourites for asset selection and checking spatial placement. By the end of the hackathon, the team had working implementations of an operation-results table, a range picker and a favourites function, alongside a first proof of concept for a 3D placement tool.
+Under the theme **“From workarounds to direct workflows”**, the team focused on four tasks: viewing operation results, entering a timespan, managing local favourites for asset selection, and checking spatial placement. By the end of the hackathon, the team had working implementations of an operation-results table, a range picker and a favourites function, alongside a first proof of concept for a 3D placement tool.
 
 ## Reading Operation Results as a Table
 
@@ -58,8 +58,6 @@ The prototype remains exploratory. Orientation is shown as read-only, and the de
 
 ## Preparing an Upstream Contribution
 
-The team plans to submit a pull request proposing the work for integration into the official [Eclipse BaSyx AAS Web UI repository](https://github.com/eclipse-basyx/basyx-aas-web-ui).
-
-The hackathon developments currently reside in the team’s development branches. They have not yet been merged into the official `main` branch; upstream review and acceptance remain the next steps.
+The team plans to submit the developed features as a contribution to the official [Eclipse BaSyx AAS Web UI project](https://github.com/eclipse-basyx/basyx-aas-web-ui).
 
 Our aim is to turn improvements developed from our experience as BaSyx users into a contribution that benefits the wider community.

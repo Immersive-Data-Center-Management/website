@@ -22,7 +22,7 @@ The toolbox follows a content workflow from preparation to distribution and visu
   src="/architecture/idtx-overview.svg"
   alt="IDTX Toolbox architecture diagram"
   title="IDTX Toolbox"
-  caption="Figure 1. IDTX Toolbox architecture."
+  caption="The details for the current publicly available tools can be found in the pilots section."
 />
 
 ### IDTX Flow: bring USD into Godot

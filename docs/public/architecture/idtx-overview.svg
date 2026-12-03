@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="28 89 1723 916" width="1723" height="916">
+  <defs/>
+  <g id="IDTX_Overview" stroke-opacity="1" stroke-dasharray="none" fill-opacity="1" stroke="none" fill="none">
+    <title>IDTX Overview</title>
+    <rect fill="white" x="28" y="89" width="1723" height="916"/>
+    <g id="IDTX_Overview_Base">
+      <title>Base</title>
+      <g id="Graphic_19">
+        <rect x="1540" y="450" width="200" height="140" fill="white"/>
+        <rect x="1540" y="450" width="200" height="140" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(1545 495.44)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="58.418" y="12" xml:space="preserve">AAS (BaSyx)</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="31.154" y="24.363998" xml:space="preserve">Hosting of datacenter metadata</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="45.3155" y="35.615997" xml:space="preserve">in shells and submodels;</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="28.742" y="46.867996" xml:space="preserve">providing live data via operations</tspan>
+        </text>
+      </g>
+      <g id="Graphic_18">
+        <rect x="1150" y="470" width="210" height="100" fill="#ffff80"/>
+        <rect x="1150" y="470" width="210" height="100" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(1155 501.066)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="70.2625" y="12" xml:space="preserve">IDTX Orca</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="43.075" y="24.363998" xml:space="preserve">Composition of USD scenes</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="50.986" y="35.615997" xml:space="preserve">based on AAS metadata</tspan>
+        </text>
+      </g>
+      <g id="Graphic_17">
+        <rect x="760" y="315" width="170" height="410" fill="#ffff80"/>
+        <rect x="760" y="315" width="170" height="410" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(765 495.44)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="50.269" y="12" xml:space="preserve">IDTX Core</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="33.74" y="24.363998" xml:space="preserve">USD asset hosting and</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="43.325" y="35.615997" xml:space="preserve">multi-user session</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="53.6525" y="46.867996" xml:space="preserve">management</tspan>
+        </text>
+      </g>
+      <g id="Graphic_14">
+        <path d="M 62 932.1698 L 168 932.1698 C 180.15026 932.1698 190 942.0196 190 954.1698 L 190 954.1698 C 190 966.3201 180.15026 976.1698 168 976.1698 L 62 976.1698 C 49.849736 976.1698 40 966.3201 40 954.1698 L 40 954.1698 C 40 942.0196 49.849736 932.1698 62 932.1698 Z" fill="white"/>
+        <path d="M 62 932.1698 L 168 932.1698 C 180.15026 932.1698 190 942.0196 190 954.1698 L 190 954.1698 C 190 966.3201 180.15026 976.1698 168 976.1698 L 62 976.1698 C 49.849736 976.1698 40 966.3201 40 954.1698 L 40 954.1698 C 40 942.0196 49.849736 932.1698 62 932.1698 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.6,5.6" stroke-width="1.4"/>
+        <text transform="translate(45 947.0018)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="27.334" y="11" xml:space="preserve">Local USD Files</tspan>
+        </text>
+      </g>
+      <g id="Graphic_13">
+        <path d="M 61.5 600.51154 L 167.5 600.51154 C 179.65026 600.51154 189.5 610.3613 189.5 622.51154 L 189.5 622.51154 C 189.5 634.6618 179.65026 644.5115 167.5 644.5115 L 61.5 644.5115 C 49.349736 644.5115 39.5 634.6618 39.5 622.51154 L 39.5 622.51154 C 39.5 610.3613 49.349736 600.51154 61.5 600.51154 Z" fill="white"/>
+        <path d="M 61.5 600.51154 L 167.5 600.51154 C 179.65026 600.51154 189.5 610.3613 189.5 622.51154 L 189.5 622.51154 C 189.5 634.6618 179.65026 644.5115 167.5 644.5115 L 61.5 644.5115 C 49.349736 644.5115 39.5 634.6618 39.5 622.51154 L 39.5 622.51154 C 39.5 610.3613 49.349736 600.51154 61.5 600.51154 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(44.5 615.34354)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="27.334" y="11" xml:space="preserve">Local USD Files</tspan>
+        </text>
+      </g>
+      <g id="Graphic_11">
+        <rect x="257" y="907.1698" width="300" height="80" fill="white"/>
+        <path d="M 257 907.1698 L 557 907.1698 L 557 987.1698 L 257 987.1698 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.6,5.6" stroke-width="1.4"/>
+      </g>
+      <g id="Graphic_12">
+        <rect x="250" y="914.1698" width="300" height="80" fill="white"/>
+        <path d="M 250 914.1698 L 550 914.1698 L 550 994.1698 L 250 994.1698 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.6,5.6" stroke-width="1.4"/>
+        <text transform="translate(255 940.8618)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="12.101" y="12" xml:space="preserve">Experiences built with IDTX Studio Conductor</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="52.822" y="24.363998" xml:space="preserve">Local / remote USD-stage-based experiences</tspan>
+        </text>
+      </g>
+      <g id="Graphic_6">
+        <rect x="250" y="487.83016" width="300" height="263.66984" fill="#ccc"/>
+        <rect x="250" y="487.83016" width="300" height="263.66984" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(256 492.83016)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="0" y="11" xml:space="preserve">IDTX Studio Tools</tspan>
+        </text>
+      </g>
+      <g id="Graphic_10">
+        <rect x="270" y="662.8829" width="260" height="59.494616" fill="#ffff80"/>
+        <rect x="270" y="662.8829" width="260" height="59.494616" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(275 679.3222)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="57.582" y="12" xml:space="preserve">IDTX Studio Conductor</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="19.7405" y="24.363998" xml:space="preserve">Create local / remote USD-stage-based experiences</tspan>
+        </text>
+      </g>
+      <g id="Graphic_9">
+        <rect x="270" y="592.7642" width="260" height="59.494616" fill="#ffff80"/>
+        <rect x="270" y="592.7642" width="260" height="59.494616" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(275 609.20354)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="71.674" y="12" xml:space="preserve">IDTX Studio Poser</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="33.2315" y="24.363998" xml:space="preserve">Inspect and author local / remote USD stages</tspan>
+        </text>
+      </g>
+      <g id="Graphic_8">
+        <rect x="270" y="522.6456" width="260" height="59.494616" fill="#ffff80"/>
+        <rect x="270" y="522.6456" width="260" height="59.494616" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(275 539.0849)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="61.196" y="12" xml:space="preserve">IDTX Studio Inspector</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="56.24" y="24.363998" xml:space="preserve">Inspect local / remote USD stages</tspan>
+        </text>
+      </g>
+      <g id="Graphic_7">
+        <rect x="270" y="801.3349" width="260" height="56" fill="#ffff80"/>
+        <rect x="270" y="801.3349" width="260" height="56" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(275 816.0269)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="92.565" y="12" xml:space="preserve">IDTX Forge</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="22.823" y="24.363998" xml:space="preserve">CLI tool to optimise USD files in size and geometry</tspan>
+        </text>
+      </g>
+      <g id="Graphic_1">
+        <rect x="250" y="100" width="300" height="300" fill="#ccc"/>
+        <rect x="250" y="100" width="300" height="300" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(256 105)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="0" y="11" xml:space="preserve">IDTX VR Prototyping Tool</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="0" y="23.335999" xml:space="preserve">Rapid prototyping tool for VR scenarios and interactions</tspan>
+        </text>
+      </g>
+      <g id="Graphic_5">
+        <rect x="270" y="310" width="260" height="75" fill="#ffff80"/>
+        <rect x="270" y="310" width="260" height="75" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(275 322.94)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="95.399" y="12" xml:space="preserve">IDTX Flow</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="53.747" y="24.363998" xml:space="preserve">Bridge between Godot applications</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="95.579" y="35.615997" xml:space="preserve">and IDTX Core</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="35.2475" y="46.867996" xml:space="preserve">Enables the Usage of USD files within Godot</tspan>
+        </text>
+      </g>
+      <g id="Graphic_2">
+        <rect x="270" y="150" width="260" height="125" fill="#999"/>
+        <rect x="270" y="150" width="260" height="125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(276 155)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="0" y="11" xml:space="preserve">IDTX VR Prototyping Tool Plugins</tspan>
+        </text>
+      </g>
+      <g id="Graphic_3">
+        <rect x="297" y="185" width="210" height="70" fill="#ffff80"/>
+        <rect x="297" y="185" width="210" height="70" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+      </g>
+      <g id="Graphic_4">
+        <rect x="290" y="192" width="210" height="70" fill="#ffff80"/>
+        <rect x="290" y="192" width="210" height="70" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(295 208.066)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="51.978" y="12" xml:space="preserve">IDTX Flow IDCM</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="28.747" y="24.363998" xml:space="preserve">Bridge between Godot applications</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="82.414" y="35.615997" xml:space="preserve">and AAS</tspan>
+        </text>
+      </g>
+      <g id="Line_34">
+        <line x1="1360" y1="550" x2="1540" y2="550.00004" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_33">
+        <line x1="1360" y1="490" x2="1540" y2="489.99996" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_32">
+        <line x1="1150" y1="550" x2="930" y2="550.0001" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_31">
+        <line x1="1150" y1="490" x2="930" y2="489.9999" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_30">
+        <path d="M 550 954.1698 L 882.5 954.1698 C 885.2614 954.1698 887.5 951.9313 887.5 949.1698 L 887.5 725" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Line_28">
+        <path d="M 550 685.5825 L 559.9945 685.5825 C 559.9982 685.5825 560.0018 685.58254 560.0055 685.58255 L 749.9945 686 C 749.9982 686 750.0018 686 750.0055 686 L 760 686" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_26">
+        <path d="M 550 547.6415 L 550 549.0001 C 550 551.7615 552.2386 554.0001 555 554.0001 L 760 554.0001" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_25">
+        <line x1="530" y1="367.99998" x2="760" y2="367.9999" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_24">
+        <line x1="530" y1="330.00002" x2="760" y2="329.99985" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_23">
+        <line x1="400.0001" y1="262" x2="400" y2="310" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_21">
+        <path d="M 507 220 L 1635 220 C 1637.7614 220 1640 222.23858 1640 225 L 1640 450" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_16">
+        <path d="M 190.5 950.7683 L 190.5 950.7683 C 204.93685 944.5063 229.84782 943.9281 246.14022 949.477 C 247.3267 949.8811 248.44866 950.3123 249.5 950.7683 M 249.5 957.5714 L 249.5 957.5714 C 235.06315 963.8334 210.15217 964.4116 193.85977 958.8627 C 192.6733 958.4586 191.55134 958.0274 190.5 957.5714" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.88,2.88" stroke-width=".72"/>
+      </g>
+      <g id="Graphic_15">
+        <path d="M 189.5 619.11 L 189.5 619.11 C 204.18154 612.848 229.51474 612.2698 246.08328 617.8187 C 247.28986 618.22276 248.43084 618.654 249.5 619.11 M 249.5 625.9131 L 249.5 625.9131 C 234.81846 632.1751 209.48526 632.7533 192.91672 627.2044 C 191.71014 626.8003 190.56916 626.3691 189.5 625.9131" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".72"/>
+      </g>
+      <g id="Graphic_84">
+        <text transform="translate(1397.975 569.0475)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="16.020502" y="9" xml:space="preserve">Store reference to</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="5.4320015" y="20.252" xml:space="preserve">composed USD stages</tspan>
+        </text>
+      </g>
+      <g id="Graphic_79">
+        <text transform="translate(1395.5 454.748)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="23.909" y="9" xml:space="preserve">Fetch shell and</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="10.652" y="20.252" xml:space="preserve">submodel information</tspan>
+        </text>
+      </g>
+      <g id="Graphic_74">
+        <text transform="translate(987.975 564.374)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="4.1810015" y="9" xml:space="preserve">Upload composed USD</tspan>
+        </text>
+      </g>
+      <g id="Graphic_69">
+        <text transform="translate(980.55 466.374)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="7.443501" y="9" xml:space="preserve">Download USD templates</tspan>
+        </text>
+      </g>
+      <g id="Graphic_64">
+        <text transform="translate(595.55 963.6678)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="24.1115" y="9" xml:space="preserve">Live session sync</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="12.618501" y="20.252" xml:space="preserve">(WebSocket / Protobuf)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_62">
+        <text transform="translate(595.55 652.2166)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="24.1115" y="9" xml:space="preserve">Live session sync</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="12.618501" y="20.252" xml:space="preserve">(WebSocket / Protobuf)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_60">
+        <text transform="translate(593.075 522.0485)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="5.584999" y="9" xml:space="preserve">Download composed USD /</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="33.4175" y="20.252" xml:space="preserve">authentication</tspan>
+        </text>
+      </g>
+      <g id="Graphic_55">
+        <text transform="translate(593.075 382.748)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="5.584999" y="9" xml:space="preserve">Download composed USD /</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="33.4175" y="20.252" xml:space="preserve">authentication</tspan>
+        </text>
+      </g>
+      <g id="Graphic_50">
+        <text transform="translate(595.55 294.748)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="24.1115" y="9" xml:space="preserve">Live session sync</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="12.618501" y="20.252" xml:space="preserve">(WebSocket / Protobuf)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_42">
+        <text transform="translate(560.197 192.999)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="20.929998" y="9" xml:space="preserve">Fetch live data via BaSyx operations</tspan>
+        </text>
+      </g>
+      <g id="Graphic_63">
+        <circle cx="655.9734" cy="954.1698" r="5.66929905896923" fill="white"/>
+        <circle cx="655.9734" cy="954.1698" r="5.66929905896923" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+      </g>
+      <g id="Graphic_49">
+        <circle cx="655" cy="330" r="5.66929905896922" fill="white"/>
+        <circle cx="655" cy="330" r="5.66929905896922" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+      </g>
+      <g id="Group_98">
+        <g id="Graphic_101">
+          <path d="M 1040 484.3307 L 1040 484.3307 C 1036.8689 484.3307 1034.3307 486.86894 1034.3307 490 L 1034.3307 490 C 1034.3307 493.13106 1036.8689 495.6693 1040 495.6693 L 1040 495.6693 C 1043.1311 495.6693 1045.6693 493.13106 1045.6693 490 L 1045.6693 490 C 1045.6693 486.86894 1043.1311 484.3307 1040 484.3307 Z" fill="white"/>
+          <path d="M 1040 484.3307 L 1040 484.3307 C 1036.8689 484.3307 1034.3307 486.86894 1034.3307 490 L 1034.3307 490 C 1034.3307 493.13106 1036.8689 495.6693 1040 495.6693 L 1040 495.6693 C 1043.1311 495.6693 1045.6693 493.13106 1045.6693 490 L 1045.6693 490 C 1045.6693 486.86894 1043.1311 484.3307 1040 484.3307 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_100"/>
+        <g id="Graphic_99">
+          <text transform="translate(1039.3981 498.6147)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_102">
+        <g id="Graphic_105">
+          <path d="M 1040 545.04996 L 1040 545.04996 C 1036.8689 545.04996 1034.3307 547.5882 1034.3307 550.71925 L 1034.3307 550.71925 C 1034.3307 553.8503 1036.8689 556.38854 1040 556.38854 L 1040 556.38854 C 1043.1311 556.38854 1045.6693 553.8503 1045.6693 550.71925 L 1045.6693 550.71925 C 1045.6693 547.5882 1043.1311 545.04996 1040 545.04996 Z" fill="white"/>
+          <path d="M 1040 545.04996 L 1040 545.04996 C 1036.8689 545.04996 1034.3307 547.5882 1034.3307 550.71925 L 1034.3307 550.71925 C 1034.3307 553.8503 1036.8689 556.38854 1040 556.38854 L 1040 556.38854 C 1043.1311 556.38854 1045.6693 553.8503 1045.6693 550.71925 L 1045.6693 550.71925 C 1045.6693 547.5882 1043.1311 545.04996 1040 545.04996 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_104"/>
+        <g id="Graphic_103">
+          <text transform="translate(1039.3981 559.33395)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_106">
+        <g id="Graphic_109">
+          <path d="M 655 362.53153 L 655 362.53153 C 658.1311 362.53153 660.6693 365.06976 660.6693 368.2008 L 660.6693 368.2008 C 660.6693 371.3319 658.1311 373.8701 655 373.8701 L 655 373.8701 C 651.8689 373.8701 649.3307 371.3319 649.3307 368.2008 L 649.3307 368.2008 C 649.3307 365.06976 651.8689 362.53153 655 362.53153 Z" fill="white"/>
+          <path d="M 655 362.53153 L 655 362.53153 C 658.1311 362.53153 660.6693 365.06976 660.6693 368.2008 L 660.6693 368.2008 C 660.6693 371.3319 658.1311 373.8701 655 373.8701 L 655 373.8701 C 651.8689 373.8701 649.3307 371.3319 649.3307 368.2008 L 649.3307 368.2008 C 649.3307 365.06976 651.8689 362.53153 655 362.53153 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_108"/>
+        <g id="Graphic_107">
+          <text transform="translate(645.9838 376.81553)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_118">
+        <g id="Graphic_121">
+          <path d="M 654.297 214.0328 L 654.297 214.0328 C 657.42806 214.0328 659.9663 216.57103 659.9663 219.7021 L 659.9663 219.7021 C 659.9663 222.83315 657.42806 225.37138 654.297 225.37138 L 654.297 225.37138 C 651.1659 225.37138 648.6277 222.83315 648.6277 219.7021 L 648.6277 219.7021 C 648.6277 216.57103 651.1659 214.0328 654.297 214.0328 Z" fill="white"/>
+          <path d="M 654.297 214.0328 L 654.297 214.0328 C 657.42806 214.0328 659.9663 216.57103 659.9663 219.7021 L 659.9663 219.7021 C 659.9663 222.83315 657.42806 225.37138 654.297 225.37138 L 654.297 225.37138 C 651.1659 225.37138 648.6277 222.83315 648.6277 219.7021 L 648.6277 219.7021 C 648.6277 216.57103 651.1659 214.0328 654.297 214.0328 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_120"/>
+        <g id="Graphic_119">
+          <text transform="translate(645.2808 228.3168)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_122">
+        <g id="Graphic_125">
+          <path d="M 1450 545.04996 L 1450 545.04996 C 1453.131 545.04996 1455.6693 547.5882 1455.6693 550.71925 L 1455.6693 550.71925 C 1455.6693 553.8503 1453.131 556.38854 1450 556.38854 L 1450 556.38854 C 1446.869 556.38854 1444.3307 553.8503 1444.3307 550.71925 L 1444.3307 550.71925 C 1444.3307 547.5882 1446.869 545.04996 1450 545.04996 Z" fill="white"/>
+          <path d="M 1450 545.04996 L 1450 545.04996 C 1453.131 545.04996 1455.6693 547.5882 1455.6693 550.71925 L 1455.6693 550.71925 C 1455.6693 553.8503 1453.131 556.38854 1450 556.38854 L 1450 556.38854 C 1446.869 556.38854 1444.3307 553.8503 1444.3307 550.71925 L 1444.3307 550.71925 C 1444.3307 547.5882 1446.869 545.04996 1450 545.04996 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_124"/>
+        <g id="Graphic_123">
+          <text transform="translate(1440.9838 559.33395)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_126">
+        <g id="Graphic_129">
+          <path d="M 1450 484.3307 L 1450 484.3307 C 1453.131 484.3307 1455.6693 486.86894 1455.6693 490 L 1455.6693 490 C 1455.6693 493.13106 1453.131 495.6693 1450 495.6693 L 1450 495.6693 C 1446.869 495.6693 1444.3307 493.13106 1444.3307 490 L 1444.3307 490 C 1444.3307 486.86894 1446.869 484.3307 1450 484.3307 Z" fill="white"/>
+          <path d="M 1450 484.3307 L 1450 484.3307 C 1453.131 484.3307 1455.6693 486.86894 1455.6693 490 L 1455.6693 490 C 1455.6693 493.13106 1453.131 495.6693 1450 495.6693 L 1450 495.6693 C 1446.869 495.6693 1444.3307 493.13106 1444.3307 490 L 1444.3307 490 C 1444.3307 486.86894 1446.869 484.3307 1450 484.3307 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_128"/>
+        <g id="Graphic_127">
+          <text transform="translate(1440.9838 498.6147)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_61">
+        <circle cx="655.9948" cy="685.79345" r="5.66929905896922" fill="white"/>
+        <circle cx="655.9948" cy="685.79345" r="5.66929905896922" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+      </g>
+      <g id="Group_110">
+        <g id="Graphic_113">
+          <path d="M 655 548.1466 L 655 548.1466 C 658.1311 548.1466 660.6693 550.68485 660.6693 553.8159 L 660.6693 553.8159 C 660.6693 556.947 658.1311 559.4852 655 559.4852 L 655 559.4852 C 651.8689 559.4852 649.3307 556.947 649.3307 553.8159 L 649.3307 553.8159 C 649.3307 550.68485 651.8689 548.1466 655 548.1466 Z" fill="white"/>
+          <path d="M 655 548.1466 L 655 548.1466 C 658.1311 548.1466 660.6693 550.68485 660.6693 553.8159 L 660.6693 553.8159 C 660.6693 556.947 658.1311 559.4852 655 559.4852 L 655 559.4852 C 651.8689 559.4852 649.3307 556.947 649.3307 553.8159 L 649.3307 553.8159 C 649.3307 550.68485 651.8689 548.1466 655 548.1466 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_112"/>
+        <g id="Graphic_111">
+          <text transform="translate(645.9838 562.4306)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Group_144">
+        <g id="Graphic_147">
+          <path d="M 394.0381 289.5363 L 394.0381 289.5363 C 394.0381 286.40523 396.5763 283.867 399.7074 283.867 L 399.7074 283.867 C 402.83845 283.867 405.3767 286.40523 405.3767 289.5363 L 405.3767 289.5363 C 405.3767 292.66735 402.83845 295.20558 399.7074 295.20558 L 399.7074 295.20558 C 396.5763 295.20558 394.0381 292.66735 394.0381 289.5363 Z" fill="white"/>
+          <path d="M 394.0381 289.5363 L 394.0381 289.5363 C 394.0381 286.40523 396.5763 283.867 399.7074 283.867 L 399.7074 283.867 C 402.83845 283.867 405.3767 286.40523 405.3767 289.5363 L 405.3767 289.5363 C 405.3767 292.66735 402.83845 295.20558 399.7074 295.20558 L 399.7074 295.20558 C 396.5763 295.20558 394.0381 292.66735 394.0381 289.5363 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_146">
+          <title>Line</title>
+        </g>
+        <g id="Graphic_145">
+          <title>R</title>
+          <text transform="translate(408.3221 298.55246) rotate(-90)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Line_153">
+        <path d="M 557 927.1698 L 797.5 927.1698 C 800.2614 927.1698 802.5 924.9313 802.5 922.1698 L 802.5 725" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4.0,4.0" stroke-width="1"/>
+      </g>
+      <g id="Graphic_152">
+        <text transform="translate(594.0698 891.5505)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="5.584999" y="9" xml:space="preserve">Download composed USD /</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="33.4175" y="20.252" xml:space="preserve">authentication</tspan>
+        </text>
+      </g>
+      <g id="Group_148">
+        <g id="Graphic_151">
+          <path d="M 655.9948 921.4613 L 655.9948 921.4613 C 659.1259 921.4613 661.6641 923.9995 661.6641 927.1306 L 661.6641 927.1306 C 661.6641 930.2616 659.1259 932.7999 655.9948 932.7999 L 655.9948 932.7999 C 652.86375 932.7999 650.3255 930.2616 650.3255 927.1306 L 650.3255 927.1306 C 650.3255 923.9995 652.86375 921.4613 655.9948 921.4613 Z" fill="white"/>
+          <path d="M 655.9948 921.4613 L 655.9948 921.4613 C 659.1259 921.4613 661.6641 923.9995 661.6641 927.1306 L 661.6641 927.1306 C 661.6641 930.2616 659.1259 932.7999 655.9948 932.7999 L 655.9948 932.7999 C 652.86375 932.7999 650.3255 930.2616 650.3255 927.1306 L 650.3255 927.1306 C 650.3255 923.9995 652.86375 921.4613 655.9948 921.4613 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_150"/>
+        <g id="Graphic_149">
+          <text transform="translate(646.9786 935.7453)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_155">
+        <path d="M 62 807.3349 L 168 807.3349 C 180.15026 807.3349 190 817.1847 190 829.3349 L 190 829.3349 C 190 841.4852 180.15026 851.3349 168 851.3349 L 62 851.3349 C 49.849736 851.3349 40 841.4852 40 829.3349 L 40 829.3349 C 40 817.1847 49.849736 807.3349 62 807.3349 Z" fill="white"/>
+        <path d="M 62 807.3349 L 168 807.3349 C 180.15026 807.3349 190 817.1847 190 829.3349 L 190 829.3349 C 190 841.4852 180.15026 851.3349 168 851.3349 L 62 851.3349 C 49.849736 851.3349 40 841.4852 40 829.3349 L 40 829.3349 C 40 817.1847 49.849736 807.3349 62 807.3349 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(45 822.1669)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="27.334" y="11" xml:space="preserve">Local USD Files</tspan>
+        </text>
+      </g>
+      <g id="Graphic_154">
+        <path d="M 190.5 825.9334 L 190.5 825.9334 C 209.95304 819.6713 243.51953 819.0932 265.47284 824.6421 C 267.07156 825.0461 268.58336 825.4774 270 825.9334 M 270 832.7364 L 270 832.7364 C 250.54696 838.9985 216.98047 839.5766 195.02715 834.0278 C 193.42844 833.6237 191.91664 833.1925 190.5 832.7364" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".72"/>
+      </g>
+    </g>
+    <g id="IDTX_Overview_Keycloak">
+      <title>Keycloak</title>
+      <g id="Graphic_20">
+        <rect x="1150" y="232.25" width="210" height="70" fill="white"/>
+        <rect x="1150" y="232.25" width="210" height="70" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        <text transform="translate(1155 253.942)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="57.75" y="12" xml:space="preserve">IDP (Keycloak)</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="40.906" y="24.363998" xml:space="preserve">Authentication / authorisation</tspan>
+        </text>
+      </g>
+      <g id="Graphic_89">
+        <text transform="translate(1274.7373 336.248)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="0" y="9" xml:space="preserve">Authentication /</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="0" y="20.252" xml:space="preserve">token validation (OIDC)</tspan>
+        </text>
+      </g>
+      <g id="Graphic_47">
+        <text transform="translate(585.65 269.07695)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="15.592998" y="9" xml:space="preserve">User authentication (OIDC)</tspan>
+        </text>
+      </g>
+      <g id="Line_134">
+        <path d="M 550 250 L 845 250 C 847.7614 250 850 252.23858 850 255 L 850 262.25 C 850 265.01142 852.2386 267.25 855 267.25 L 1149.3 267.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Group_114">
+        <g id="Graphic_117">
+          <path d="M 654.3727 244.08565 L 654.3727 244.08565 C 657.5038 244.08565 660.042 246.62387 660.042 249.75494 L 660.042 249.75494 C 660.042 252.886 657.5038 255.42423 654.3727 255.42423 L 654.3727 255.42423 C 651.2416 255.42423 648.7034 252.886 648.7034 249.75494 L 648.7034 249.75494 C 648.7034 246.62387 651.2416 244.08565 654.3727 244.08565 Z" fill="white"/>
+          <path d="M 654.3727 244.08565 L 654.3727 244.08565 C 657.5038 244.08565 660.042 246.62387 660.042 249.75494 L 660.042 249.75494 C 660.042 252.886 657.5038 255.42423 654.3727 255.42423 L 654.3727 255.42423 C 651.2416 255.42423 648.7034 252.886 648.7034 249.75494 L 648.7034 249.75494 C 648.7034 246.62387 651.2416 244.08565 654.3727 244.08565 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_116"/>
+        <g id="Graphic_115">
+          <text transform="translate(645.3565 258.36964)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Line_135">
+        <path d="M 1255 302.25 L 1255 312.24164 C 1255 312.2472 1255 312.2528 1255 312.25836 L 1254.7055 400.33413 C 1254.7054 400.34794 1254.7054 400.36175 1254.7055 400.37555 L 1255 459.98765 C 1255 459.9959 1255 460.0041 1255 460.01235 L 1255 470" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_136">
+        <path d="M 1255 302.25 L 1255 312.24164 C 1255 312.2472 1255 312.2528 1255 312.25836 L 1254.722 395.36594 C 1254.7129 398.123 1252.4736 400.35233 1249.7165 400.3492 L 940.0028 399.99997 C 940.0009 399.99997 939.9991 399.99997 939.9972 399.99997 L 930 399.99997" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_137">
+        <path d="M 1255 302.25 L 1255 312.24164 C 1255 312.2472 1255 312.2528 1255 312.25836 L 1254.7222 395.3381 C 1254.713 398.09953 1256.944 400.3456 1259.7054 400.3548 C 1259.711 400.35483 1259.7166 400.35484 1259.7221 400.35484 L 1585 400.35484 C 1587.7614 400.35484 1590 402.5934 1590 405.35484 L 1590 450" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Group_130">
+        <g id="Graphic_133">
+          <path d="M 1249.153 351.7005 L 1249.153 351.7005 C 1249.153 348.56946 1251.6912 346.03123 1254.8223 346.03123 L 1254.8223 346.03123 C 1257.9533 346.03123 1260.4916 348.56946 1260.4916 351.7005 L 1260.4916 351.7005 C 1260.4916 354.8316 1257.9533 357.3698 1254.8223 357.3698 L 1254.8223 357.3698 C 1251.6912 357.3698 1249.153 354.8316 1249.153 351.7005 Z" fill="white"/>
+          <path d="M 1249.153 351.7005 L 1249.153 351.7005 C 1249.153 348.56946 1251.6912 346.03123 1254.8223 346.03123 L 1254.8223 346.03123 C 1257.9533 346.03123 1260.4916 348.56946 1260.4916 351.7005 L 1260.4916 351.7005 C 1260.4916 354.8316 1257.9533 357.3698 1254.8223 357.3698 L 1254.8223 357.3698 C 1251.6912 357.3698 1249.153 354.8316 1249.153 351.7005 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+        </g>
+        <g id="Line_132">
+          <title>Line</title>
+        </g>
+        <g id="Graphic_131">
+          <title>R</title>
+          <text transform="translate(1263.437 360.7167) rotate(-90)" fill="black">
+            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
+          </text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

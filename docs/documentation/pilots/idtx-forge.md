@@ -76,6 +76,10 @@ IDTX Forge is actively being developed as a core component of the Immersive Digi
 
 ---
 
+[Explore the IDTX Toolbox architecture](/documentation/architecture/idtx-toolbox)
+
+---
+
 *IDTX Forge is open source and welcomes contributions, feature requests, and feedback. Learn more at the project repository.*
 
 <GitHubButton href="https://github.com/Immersive-Data-Center-Management/idtx-forge" label="View idtx-forge on GitHub" />

@@ -8,11 +8,14 @@
   },
   "devDependencies": {
     "@11ty/gray-matter": "^3.0.0",
+    "@lizenz/checker": "^0.0.2",
     "@types/node": "^26.6.6",
     "prettier": "^3.10.1",
     "vitepress": "^2.0.0-alpha.21"
   },
   "scripts": {
+    "licenses:generate": "node thirdparty/generate.mjs",
+    "licenses:check": "node thirdparty/generate.mjs --check",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",

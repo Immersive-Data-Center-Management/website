@@ -27,6 +27,7 @@ Copied and adapted from: https://github.com/vuejs/vitepress/blob/828000099843c98
 -->
 
 <script setup lang="ts">
+import { withBase } from 'vitepress';
 import { useLayout } from 'vitepress/theme';
 
 const { hasSidebar } = useLayout()
@@ -61,6 +62,8 @@ const { hasSidebar } = useLayout()
         <span class="legal-copyright">An SAP Open Source Project</span>
       </div>
       <div class="legal-bar-links">
+        <a :href="withBase('/third-party-licenses')">Third-party Notices</a>
+        <span class="legal-sep">·</span>
         <a href="https://www.sap.com/germany/about/legal/impressum-se.html" target="_blank" rel="noopener">Legal Disclosure</a>
       </div>
     </div>

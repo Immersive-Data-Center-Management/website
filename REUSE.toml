@@ -9,3 +9,13 @@ path = "**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 SAP SE or an SAP affiliate company and website contributors"
 SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "THIRDPARTY.txt"
+precedence = "closest"
+SPDX-License-Identifier = "MIT AND Apache-2.0 AND OFL-1.1"
+
+[[annotations]]
+path = "thirdparty/preact-LICENSE.txt"
+precedence = "closest"
+SPDX-License-Identifier = "MIT"

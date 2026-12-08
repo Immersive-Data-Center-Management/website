@@ -38,6 +38,26 @@ The viewer supports drag, touch pinch, trackpad scrolling, and Ctrl/Cmd + wheel
 zoom. Keyboard controls are `+`/`−` for zoom, arrow keys for movement, `0` to fit,
 and Escape to close. Small screens use the full viewport.
 
+## Third-party notices
+
+`THIRDPARTY.txt` at the repo root contains copyright and license notices for all
+runtime packages and fonts. The footer links to a page that renders it and offers
+a download. `docs/third-party-licenses.data.mts` is the VitePress data loader
+that parses it.
+
+`thirdparty/` holds the generator:
+
+- `generate.mjs` builds the site in a temp directory, then uses `@lizenz/checker`
+  to collect package versions and license texts. It also pulls Inter's font notice
+  from VitePress.
+
+After dependency updates, run `npm run licenses:generate` and commit the result.
+Run `npm run licenses:check` to verify it's current. Client packages — including
+transitive and dynamically loaded ones — are detected automatically. Notices
+embedded inside packages (Preact, Inter) still need manual review when they
+change. Update `REUSE.toml` if any licenses change; REUSE reads copyright holders
+directly from the notice files.
+
 ## Support, Feedback, Contributing
 
 This project is provided as-is and will only be maintained by SAP employees. However, we are open to bug reports via [GitHub issues](https://github.com/Immersive-Data-Center-Management/website/issues).

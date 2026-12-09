@@ -1,85 +1,90 @@
 ---
-title: "AAS + AR On-site Check: Connecting Technicians and Digital Twins"
+title: "AAS On-site Check: From Asset Identification to Inspection Report"
 ---
 
-# AAS + AR On-site Check: Connecting Technicians and Digital Twins
+# AAS On-site Check: From Asset Identification to Inspection Report
 
 **IDCM Research Team · November 2026**
 
 ## Overview
 
-This experiment explores how augmented reality (AR) and an Asset Administration Shell (AAS) can support a technician standing in front of real data center hardware. An Android app identifies an unreachable server from its operational data, shows its position in a 3D rack, and uses QR codes to confirm the physical component. The technician then inspects the server and sends a short report back into its digital twin. Built with Godot, ARCore, and [IDTX Flow](/documentation/pilots/idtx-flow), the sample connects live asset data, OpenUSD models, and on-site inspection in one workflow. Its AR interface brings camera-based identification and digital asset information together on the technician's phone.
+An IDCM demonstrator connects mobile asset identification and inspection reporting through the **Asset Administration Shell (AAS)**. Using simulated operational data, an Android app flags an unreachable server, shows its position in a 3D rack, and checks a scanned QR identifier against the target component. The technician can then inspect the server and write a finding back to its AAS record.
 
-<img src="/samples/aas-on-site-check/task.png" alt="Inspection task with DemoServer02 highlighted in the 3D rack" width="300" style="max-width: 100%; height: auto;" />
+The app uses Godot for its interface and ARCore for the camera feed. It loads OpenUSD models through [IDTX Flow](/documentation/pilots/idtx-flow).
 
-_Figure 1: The task screen directs the technician to DemoServer02 at Rack 01, rack unit U3, and highlights the component in the 3D rack._
+<img src="/samples/aas-on-site-check/task.png" alt="Inspection task with DemoServer02 highlighted in the 3D rack" width="300" style="display: block; max-width: 100%; height: auto; margin-inline: auto;" />
+
+_Figure 1. The task screen highlights DemoServer02 in the 3D rack and directs the technician to Rack 01, rack unit U3._
 
 ## What Problem Does It Solve?
 
-A monitoring system can identify a server that needs attention, but a technician still has to locate the right rack, distinguish between similar components, and record what they find. Moving between asset lists, physical labels, and separate reporting tools makes that process harder.
+An inspection task needs enough context for a technician to locate the right rack, distinguish the target server from adjacent components, and record what they find.
 
-This experiment uses the AAS as the shared source for component identity, rack position, operational status, and the latest inspection report. A QR code containing the component's AAS shell identifier links the physical hardware directly to its digital record.
+This experiment uses the AAS to connect the server’s identity, rack position, and operational data with a report of the technician’s observation. A QR label on the component provides the link to its digital record.
 
 ## Key Findings
 
-The sample demonstrates a complete read-and-write workflow around the AAS. The inspection task is derived from operational data, the 3D rack layout comes from its bill of material, and the report is stored on the inspected component. No separate task object is needed for this demonstration.
+The demonstrator uses AAS data throughout the inspection workflow, from deriving the task and assembling the rack view to storing the latest report. QR scanning checks the component’s identity and provides directions when the technician scans another part.
 
-Scanning the wrong component produces guidance to the target server's slot; scanning the correct one opens the inspection. Role-based access also applies to the workflow: Eclipse BaSyx allows the technician to read asset data while restricting writes to the inspection report.
-
-The scenario uses simulated operational values and a deliberately unreachable server. Submitting a report updates the latest inspection, while the server remains unreachable: the technician's observation records a check without resolving the simulated fault.
+BaSyx enforces write access limited to the inspection report. Submitting a report updates the asset’s latest inspection record while the simulator continues to mark the server as unreachable.
 
 ## What We Built
 
-### A Task Derived from Live Asset Data
+### Locating the Server
 
-After login through Keycloak, the app reads the components of DemoRack01 and their `OperationalData`. The demo simulator keeps DemoServer02 unreachable, prompting a task to check it at Rack 01, rack unit U3. The task screen also shows the previous inspection report when one is available.
+The workflow begins when the technician signs in. The app reads the components of `DemoRack01` and their operational data. In the demo environment, a simulator keeps `DemoServer02` unreachable, prompting the app to display an inspection task and highlight the server in the 3D rack. The component’s status determines the task displayed by the app.
 
-::: info Demo scope and production architecture
-Reading the demo rack's component status directly on the Android device keeps this experiment self-contained. In a production deployment, a backend monitoring service would detect a fault and issue an event or service task. The mobile app would respond to that notification and load the affected asset's details, rather than scan all racks to check their health. This sample focuses on the subsequent on-site identification, inspection, and reporting workflow.
-:::
+### Connecting Asset Data and the 3D Rack
 
-### A 3D Rack Built from the AAS
+The app reads four AAS submodels to assemble the rack view and supply inspection details.
 
-The rack's `HierarchicalStructures` submodel supplies its components and their slot positions. IDTX Flow loads the OpenUSD models at runtime from URLs in each asset's `Models3D` submodel. The task screen displays the assembled rack with the target server marked, giving the technician visual context before approaching the hardware.
+- `HierarchicalStructures` identifies the rack’s components and their slots.
+- `Models3D` provides URLs for the OpenUSD models, which IDTX Flow loads at runtime.
+- `Nameplate` supplies product and serial-number information.
+- `OperationalData` supplies the simulated status and measurements. Its `LastInspection` property stores the report.
 
-### QR-Guided Component Identification with AR
+The AAS supplies the component relationships and model references, while OpenUSD provides the 3D representation.
 
-The technician scans a component's QR code to confirm its identity. If they scan DemoServer01 at rack unit U2, the app explains that DemoServer02 is one rack unit above. The correct code opens the inspection screen.
+### Identifying the Correct Component
 
-<img src="/samples/aas-on-site-check/scan-wrong-part.png" alt="QR scan identifying DemoServer01 and directing the technician one rack unit above" width="300" style="max-width: 100%; height: auto;" />
+At the rack, the technician scans QR labels using ML Kit barcode scanning on the ARCore camera feed. Each label contains the component’s AAS shell identifier. If the technician scans another component, the app explains where the target is relative to it. Scanning the correct server displays a button that opens the inspection screen.
 
-_Figure 2: Scanning the wrong component displays its identity and guidance to the target server._
+<img src="/samples/aas-on-site-check/scan-wrong-part.png" alt="QR scan identifying DemoServer01 and directing the technician one rack unit above" width="300" style="display: block; max-width: 100%; height: auto; margin-inline: auto;" />
 
-### Inspection Reports in the Digital Twin
+_Figure 2. Scanning another component displays its identity and guidance to the target server._
 
-The inspection screen combines the camera image with nameplate information and operational values polled every three seconds. The technician selects a visual finding and can take a photo.
+### Recording an Inspection Finding
 
-<img src="/samples/aas-on-site-check/inspection.png" alt="Desktop inspection preview with server details, a finding selector, and report controls" width="300" style="max-width: 100%; height: auto;" />
+The inspection screen combines the camera view with nameplate information and simulated operational values, polled every three seconds. To submit a report, the technician must select a visual finding and take a photo.
 
-_Figure 3: The inspection screen shows AAS data and reporting controls. This desktop preview uses a placeholder where the Android app displays the camera view._
+<img src="/samples/aas-on-site-check/inspection.png" alt="Desktop inspection preview with server details, a finding selector, and report controls" width="300" style="display: block; max-width: 100%; height: auto; margin-inline: auto;" />
 
-Sending the report writes the timestamp, technician name, finding, and whether a photo was taken into `LastInspection`; the photo itself is not uploaded. The next person opening the app can see that report.
+_Figure 3. The desktop preview shows AAS data and reporting controls. A placeholder occupies the area used for the camera view on Android._
 
-<img src="/samples/aas-on-site-check/task-with-report.png" alt="Task screen displaying the latest inspection report for DemoServer02" width="300" style="max-width: 100%; height: auto;" />
+The app writes the timestamp, technician name, finding, and a flag confirming that a photo was taken into `LastInspection`. **The photo itself is not uploaded.** The report then appears on the task screen and is available to the next person who opens the app.
 
-_Figure 4: After submission, the task screen shows the latest report with its timestamp, technician, finding, and photo status._
+The `technician_1` account can read the demo data but write only `LastInspection`. BaSyx enforces that restriction.
+
+<img src="/samples/aas-on-site-check/task-with-report.png" alt="Task screen displaying the latest inspection report for DemoServer02" width="300" style="display: block; max-width: 100%; height: auto; margin-inline: auto;" />
+
+_Figure 4. After submission, the task screen shows the latest report with its timestamp, technician, finding, and photo status._
 
 ## Getting Started
 
-The documented setup uses Windows, Godot 4.7.2 or later, and Docker Compose. Camera scanning requires an ARCore-compatible Android phone with arm64 support.
+The documented requirements specify Windows, Godot 4.7.2, and the shared demo stack. Camera-based scanning requires an ARCore-compatible Android phone with an arm64 architecture and network access to the stack’s login, AAS, and model-serving endpoints.
 
-The sample includes a local backend with authentication, AAS records, 3D assets, and simulated operational data, plus QR labels for trying the workflow without a real rack. A desktop mode lets you explore the flow by entering a QR identifier in a text field. For camera scanning, the phone needs access to the backend through USB or Wi-Fi.
+For a desktop check, the scan screen provides a text field for the QR identifier. To try camera scanning with a phone, display the supplied rack image on a monitor or print the included labels. Reseeding the demo stack clears the inspection reports.
 
-Follow the [setup guide in the experiment README](https://github.com/Immersive-Data-Center-Management/samples/tree/experiments_2-3/Experiment_2#requirements-and-setup) for installation, demo login, and device connection instructions. This is a demonstration setup, not intended for production use; its AAS data and inspection reports are temporary.
+See the [requirements and setup instructions](https://github.com/Immersive-Data-Center-Management/samples/tree/main/Experiment_2#requirements-and-setup) for installation and connection details.
 
 ## Why It Matters
 
-Digital twins become more useful when technicians can consult and update them where the equipment is installed. Augmented reality provides the camera-based context for this interaction, while AAS records and OpenUSD models supply asset identity, live values, and the 3D rack view. Together, they connect the physical inspection with its digital record.
+The sample extends asset visualization into inspection reporting. Technicians can record an on-site observation against the same component record used to identify the hardware. It builds on the approach demonstrated in the [AAS + OpenUSD Viewer](/documentation/samples/aas-openusd-viewer).
 
-It extends the [AAS + OpenUSD Viewer](/documentation/samples/aas-openusd-viewer) approach into a physical maintenance scenario: locating an asset, confirming its identity, and returning an observation to its digital twin. The result provides a concrete starting point for exploring mobile service workflows within the Immersive Data Center Management project.
+For infrastructure architects, the demonstrator shows how asset identifiers, rack relationships, model references, and a restricted report-writing operation support one mobile workflow. The sample is intended for demonstration only.
 
 ---
 
 _This experiment is open source and part of the Immersive Data Center Management project._
 
-<GitHubButton href="https://github.com/Immersive-Data-Center-Management/samples/tree/experiments_2-3/Experiment_2" label="View Sample on GitHub" />
+<GitHubButton href="https://github.com/Immersive-Data-Center-Management/samples/tree/main/Experiment_2" label="View Sample on GitHub" />

@@ -63,7 +63,7 @@ In IDCM, AI is used as an interaction layer and decision‑support co‑pilot, a
 
 ## What We Have Built So Far
 
-The IDCM project is part of the European Union’s Apeiro initiative and aligns its deliverables with the program’s standards, including research papers, proof-of-concepts (POCs), and pilot implementations. So far, three papers have been developed covering different aspects of data centers and open-source technologies, with one paper published in the context of the CHI Conference in Barcelona in 2026.
+The IDCM project is part of the European Union's Apeiro initiative and aligns its deliverables with the program's standards, including research papers, proof-of-concepts (POCs), and pilot implementations. So far, three papers have been developed covering different aspects of data centers and open-source technologies, with one paper published in the context of the CHI Conference in Barcelona in 2026.
 
 A key contribution of the project so far prototype POC that combines open-source tools, semantic models, XR visualization, and AI-based interaction. This prototype is designed to demonstrate how these technologies can be integrated into a coherent system. In Addition to this prototype first contributions to the IDTX community have been published on Github, showing that proprietary tools can be replaced with open-source tools.
 

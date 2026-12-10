@@ -4,13 +4,13 @@
   "private": true,
   "description": "Website for the Immersive Data Center Management project",
   "engines": {
-    "node": "24.15.0"
+    "node": "26.13.1"
   },
   "devDependencies": {
     "@11ty/gray-matter": "^3.0.0",
-    "@types/node": "^26.6.5",
-    "prettier": "^3.9.10",
-    "vitepress": "^2.0.0-alpha.20"
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "vitepress": "^2.0.0-alpha.21"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",
@@ -20,7 +20,7 @@
     "format:write": "prettier --write \"docs/**/*.md\""
   },
   "dependencies": {
-    "@ui5/webcomponents": "^2.27.2",
-    "@ui5/webcomponents-icons": "^2.27.2"
+    "@ui5/webcomponents": "^2.29.0",
+    "@ui5/webcomponents-icons": "^2.29.0"
   }
 }

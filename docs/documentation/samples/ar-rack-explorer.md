@@ -70,7 +70,7 @@ The experiment includes its model assets and generates component data locally. F
 
 ## Why It Matters
 
-The sample gives interface developers a concrete example of carrying component selection and changing data across camera-based and independent 3D views. It connects spatial recognition at the rack with continued exploration away from the target.
+The sample gives AR application developers a concrete example of carrying component selection and changing data across camera-based and independent 3D views. It connects spatial recognition at the rack with continued exploration away from the target.
 
 For infrastructure architects, the experiment illustrates how image tracking, OpenUSD models, selection, and data presentation can work together in a mobile interface. The sample is intended for demonstration only.
 

@@ -20,25 +20,25 @@ _Figure 1. The task screen highlights DemoServer02 in the 3D rack and directs th
 
 An inspection task needs enough context for a technician to locate the right rack, distinguish the target server from adjacent components, and record what they find.
 
-This experiment uses the AAS to connect the server’s identity, rack position, and operational data with a report of the technician’s observation. A QR label on the component provides the link to its digital record.
+This experiment uses the AAS to connect the server's identity, rack position, and operational data with a report of the technician's observation. A QR label on the component provides the link to its digital record.
 
 ## Key Findings
 
-The demonstrator uses AAS data throughout the inspection workflow, from deriving the task and assembling the rack view to storing the latest report. QR scanning checks the component’s identity and provides directions when the technician scans another part.
+The demonstrator uses AAS data throughout the inspection workflow, from deriving the task and assembling the rack view to storing the latest report. QR scanning checks the component's identity and provides directions when the technician scans another part.
 
-BaSyx enforces write access limited to the inspection report. Submitting a report updates the asset’s latest inspection record while the simulator continues to mark the server as unreachable.
+BaSyx enforces write access limited to the inspection report. Submitting a report updates the asset's latest inspection record while the simulator continues to mark the server as unreachable.
 
 ## What We Built
 
 ### Locating the Server
 
-The workflow begins when the technician signs in. The app reads the components of `DemoRack01` and their operational data. In the demo environment, a simulator keeps `DemoServer02` unreachable, prompting the app to display an inspection task and highlight the server in the 3D rack. The component’s status determines the task displayed by the app.
+The workflow begins when the technician signs in. The app reads the components of `DemoRack01` and their operational data. In the demo environment, a simulator keeps `DemoServer02` unreachable, prompting the app to display an inspection task and highlight the server in the 3D rack. The component's status determines the task displayed by the app.
 
 ### Connecting Asset Data and the 3D Rack
 
 The app reads four AAS submodels to assemble the rack view and supply inspection details.
 
-- `HierarchicalStructures` identifies the rack’s components and their slots.
+- `HierarchicalStructures` identifies the rack's components and their slots.
 - `Models3D` provides URLs for the OpenUSD models, which IDTX Flow loads at runtime.
 - `Nameplate` supplies product and serial-number information.
 - `OperationalData` supplies the simulated status and measurements. Its `LastInspection` property stores the report.
@@ -47,7 +47,7 @@ The AAS supplies the component relationships and model references, while OpenUSD
 
 ### Identifying the Correct Component
 
-At the rack, the technician scans QR labels using ML Kit barcode scanning on the ARCore camera feed. Each label contains the component’s AAS shell identifier. If the technician scans another component, the app explains where the target is relative to it. Scanning the correct server displays a button that opens the inspection screen.
+At the rack, the technician scans QR labels using ML Kit barcode scanning on the ARCore camera feed. Each label contains the component's AAS shell identifier. If the technician scans another component, the app explains where the target is relative to it. Scanning the correct server displays a button that opens the inspection screen.
 
 <img src="/samples/aas-on-site-check/scan-wrong-part.png" alt="QR scan identifying DemoServer01 and directing the technician one rack unit above" width="300" style="display: block; max-width: 100%; height: auto; margin-inline: auto;" />
 
@@ -71,7 +71,7 @@ _Figure 4. After submission, the task screen shows the latest report with its ti
 
 ## Getting Started
 
-The documented requirements specify Windows, Godot 4.7.2, and the shared demo stack. Camera-based scanning requires an ARCore-compatible Android phone with an arm64 architecture and network access to the stack’s login, AAS, and model-serving endpoints.
+The documented requirements specify Windows, Godot 4.7.2, and the shared demo stack. Camera-based scanning requires an ARCore-compatible Android phone with an arm64 architecture and network access to the stack's login, AAS, and model-serving endpoints.
 
 For a desktop check, the scan screen provides a text field for the QR identifier. To try camera scanning with a phone, display the supplied rack image on a monitor or print the included labels. Reseeding the demo stack clears the inspection reports.
 

@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "@11ty/gray-matter": "^3.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "prettier": "^3.10.2",
     "vitepress": "^2.0.0-alpha.21"
   },

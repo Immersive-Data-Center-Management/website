@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="28 89 1723 916" width="1723" height="916">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" viewBox="28 89 1723 916" width="1723" height="916">
   <defs/>
-  <g id="IDTX_Overview" stroke-opacity="1" stroke-dasharray="none" fill-opacity="1" stroke="none" fill="none">
+  <g id="IDTX_Overview" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
     <title>IDTX Overview</title>
     <rect fill="white" x="28" y="89" width="1723" height="916"/>
     <g id="IDTX_Overview_Base">
@@ -105,8 +105,8 @@
         <rect x="250" y="100" width="300" height="300" fill="#ccc"/>
         <rect x="250" y="100" width="300" height="300" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
         <text transform="translate(256 105)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="0" y="11" xml:space="preserve">IDTX VR Prototyping Tool</tspan>
-          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="0" y="23.335999" xml:space="preserve">Rapid prototyping tool for VR scenarios and interactions</tspan>
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="0" y="11" xml:space="preserve">IDTX VR Application</tspan>
+          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="0" y="23.335999" xml:space="preserve">VR Godot project using the IDTX plugins</tspan>
         </text>
       </g>
       <g id="Graphic_5">
@@ -123,7 +123,7 @@
         <rect x="270" y="150" width="260" height="125" fill="#999"/>
         <rect x="270" y="150" width="260" height="125" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
         <text transform="translate(276 155)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="0" y="11" xml:space="preserve">IDTX VR Prototyping Tool Plugins</tspan>
+          <tspan font-family="Helvetica Neue" font-size="12" fill="black" x="0" y="11" xml:space="preserve">IDTX Flow Plugins</tspan>
         </text>
       </g>
       <g id="Graphic_3">
@@ -219,7 +219,7 @@
         </text>
       </g>
       <g id="Graphic_55">
-        <text transform="translate(593.075 382.748)" fill="black">
+        <text transform="translate(593.075 384.245)" fill="black">
           <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="5.584999" y="9" xml:space="preserve">Download composed USD /</tspan>
           <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="33.4175" y="20.252" xml:space="preserve">authentication</tspan>
         </text>
@@ -376,67 +376,6 @@
       </g>
       <g id="Graphic_154">
         <path d="M 190.5 825.9334 L 190.5 825.9334 C 209.95304 819.6713 243.51953 819.0932 265.47284 824.6421 C 267.07156 825.0461 268.58336 825.4774 270 825.9334 M 270 832.7364 L 270 832.7364 C 250.54696 838.9985 216.98047 839.5766 195.02715 834.0278 C 193.42844 833.6237 191.91664 833.1925 190.5 832.7364" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width=".72"/>
-      </g>
-    </g>
-    <g id="IDTX_Overview_Keycloak">
-      <title>Keycloak</title>
-      <g id="Graphic_20">
-        <rect x="1150" y="232.25" width="210" height="70" fill="white"/>
-        <rect x="1150" y="232.25" width="210" height="70" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
-        <text transform="translate(1155 253.942)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="13" fill="black" x="57.75" y="12" xml:space="preserve">IDP (Keycloak)</tspan>
-          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="40.906" y="24.363998" xml:space="preserve">Authentication / authorisation</tspan>
-        </text>
-      </g>
-      <g id="Graphic_89">
-        <text transform="translate(1274.7373 336.248)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="0" y="9" xml:space="preserve">Authentication /</tspan>
-          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="0" y="20.252" xml:space="preserve">token validation (OIDC)</tspan>
-        </text>
-      </g>
-      <g id="Graphic_47">
-        <text transform="translate(585.65 269.07695)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="9" fill="black" x="15.592998" y="9" xml:space="preserve">User authentication (OIDC)</tspan>
-        </text>
-      </g>
-      <g id="Line_134">
-        <path d="M 550 250 L 845 250 C 847.7614 250 850 252.23858 850 255 L 850 262.25 C 850 265.01142 852.2386 267.25 855 267.25 L 1149.3 267.25" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-      </g>
-      <g id="Group_114">
-        <g id="Graphic_117">
-          <path d="M 654.3727 244.08565 L 654.3727 244.08565 C 657.5038 244.08565 660.042 246.62387 660.042 249.75494 L 660.042 249.75494 C 660.042 252.886 657.5038 255.42423 654.3727 255.42423 L 654.3727 255.42423 C 651.2416 255.42423 648.7034 252.886 648.7034 249.75494 L 648.7034 249.75494 C 648.7034 246.62387 651.2416 244.08565 654.3727 244.08565 Z" fill="white"/>
-          <path d="M 654.3727 244.08565 L 654.3727 244.08565 C 657.5038 244.08565 660.042 246.62387 660.042 249.75494 L 660.042 249.75494 C 660.042 252.886 657.5038 255.42423 654.3727 255.42423 L 654.3727 255.42423 C 651.2416 255.42423 648.7034 252.886 648.7034 249.75494 L 648.7034 249.75494 C 648.7034 246.62387 651.2416 244.08565 654.3727 244.08565 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
-        </g>
-        <g id="Line_116"/>
-        <g id="Graphic_115">
-          <text transform="translate(645.3565 258.36964)" fill="black">
-            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
-          </text>
-        </g>
-      </g>
-      <g id="Line_135">
-        <path d="M 1255 302.25 L 1255 312.24164 C 1255 312.2472 1255 312.2528 1255 312.25836 L 1254.7055 400.33413 C 1254.7054 400.34794 1254.7054 400.36175 1254.7055 400.37555 L 1255 459.98765 C 1255 459.9959 1255 460.0041 1255 460.01235 L 1255 470" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-      </g>
-      <g id="Line_136">
-        <path d="M 1255 302.25 L 1255 312.24164 C 1255 312.2472 1255 312.2528 1255 312.25836 L 1254.722 395.36594 C 1254.7129 398.123 1252.4736 400.35233 1249.7165 400.3492 L 940.0028 399.99997 C 940.0009 399.99997 939.9991 399.99997 939.9972 399.99997 L 930 399.99997" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-      </g>
-      <g id="Line_137">
-        <path d="M 1255 302.25 L 1255 312.24164 C 1255 312.2472 1255 312.2528 1255 312.25836 L 1254.7222 395.3381 C 1254.713 398.09953 1256.944 400.3456 1259.7054 400.3548 C 1259.711 400.35483 1259.7166 400.35484 1259.7221 400.35484 L 1585 400.35484 C 1587.7614 400.35484 1590 402.5934 1590 405.35484 L 1590 450" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
-      </g>
-      <g id="Group_130">
-        <g id="Graphic_133">
-          <path d="M 1249.153 351.7005 L 1249.153 351.7005 C 1249.153 348.56946 1251.6912 346.03123 1254.8223 346.03123 L 1254.8223 346.03123 C 1257.9533 346.03123 1260.4916 348.56946 1260.4916 351.7005 L 1260.4916 351.7005 C 1260.4916 354.8316 1257.9533 357.3698 1254.8223 357.3698 L 1254.8223 357.3698 C 1251.6912 357.3698 1249.153 354.8316 1249.153 351.7005 Z" fill="white"/>
-          <path d="M 1249.153 351.7005 L 1249.153 351.7005 C 1249.153 348.56946 1251.6912 346.03123 1254.8223 346.03123 L 1254.8223 346.03123 C 1257.9533 346.03123 1260.4916 348.56946 1260.4916 351.7005 L 1260.4916 351.7005 C 1260.4916 354.8316 1257.9533 357.3698 1254.8223 357.3698 L 1254.8223 357.3698 C 1251.6912 357.3698 1249.153 354.8316 1249.153 351.7005 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
-        </g>
-        <g id="Line_132">
-          <title>Line</title>
-        </g>
-        <g id="Graphic_131">
-          <title>R</title>
-          <text transform="translate(1263.437 360.7167) rotate(-90)" fill="black">
-            <tspan font-family="Arial" font-size="6" fill="black" x="2.642551" y="5" xml:space="preserve">R</tspan>
-          </text>
-        </g>
       </g>
     </g>
   </g>

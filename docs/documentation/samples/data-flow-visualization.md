@@ -62,7 +62,7 @@ The documented setup requires Windows and Godot 4.7.2. The required IDTX Flow bu
 2. Click **IDTXFlow** above the viewport and import a stage containing a curve from the supplied `usd` folder.
 3. Select the **CurveBaker** node and click **Bake path3D positions** to generate the textures and create the particle emitter.
 
-See the [requirements and setup instructions](https://github.com/Immersive-Data-Center-Management/samples/tree/experiment_5/Experiment_5#requirements-and-setup) for the accompanying walkthrough.
+See the [requirements and setup instructions](https://github.com/Immersive-Data-Center-Management/samples/tree/main/Experiment_4#requirements-and-setup) for the accompanying walkthrough.
 
 ## Why It Matters
 
@@ -72,4 +72,4 @@ The sample gives developers a starting point for exploring relationships between
 
 _This experiment is open source and part of the Immersive Data Center Management project._
 
-<GitHubButton href="https://github.com/Immersive-Data-Center-Management/samples/tree/experiment_5/Experiment_5" label="View Sample on GitHub" />
+<GitHubButton href="https://github.com/Immersive-Data-Center-Management/samples/tree/main/Experiment_4" label="View Sample on GitHub" />

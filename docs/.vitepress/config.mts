@@ -99,6 +99,7 @@ export default defineConfig({
             { text: "AAS + OpenUSD Viewer", link: "/documentation/samples/aas-openusd-viewer" },
             { text: "AAS + AR On-site Check", link: "/documentation/samples/aas-on-site-check" },
             { text: "AR Rack Explorer", link: "/documentation/samples/ar-rack-explorer" },
+            { text: "Data Flow Visualization", link: "/documentation/samples/data-flow-visualization" },
           ]
         },
       ],

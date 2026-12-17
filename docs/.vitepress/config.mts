@@ -82,6 +82,16 @@ export default defineConfig({
             }
           ]
         },
+        {
+          text: "Deep Dives",
+          link: "/overview/deep-dives/",
+          items: [
+            {
+              text: "Data Center Lifecycle",
+              link: "/overview/deep-dives/data-center-lifecycle"
+            }
+          ]
+        },
       ],
       "documentation": [
         {

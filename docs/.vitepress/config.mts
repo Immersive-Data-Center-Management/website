@@ -85,6 +85,13 @@ export default defineConfig({
       ],
       "documentation": [
         {
+          text: '<ui5-icon name="Chart-Tree-Map" class="sidebar-section-icon"></ui5-icon><span>Architecture</span>',
+          items: [
+            { text: "Overall Architecture", link: "/documentation/architecture/overall-architecture" },
+            { text: "IDTX Toolbox", link: "/documentation/architecture/idtx-toolbox" },
+          ]
+        },
+        {
           text: '<ui5-icon name="flag-2" class="sidebar-section-icon"></ui5-icon><span>Pilots</span>',
           items: [
             { text: "IDTX Flow", link: "/documentation/pilots/idtx-flow" },
